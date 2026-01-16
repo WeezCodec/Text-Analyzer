@@ -1,6 +1,7 @@
 """
 FILE ANALYZER : 
-Reads from file and stores it .
+Opens a .txt file , read from it and validates : 
+file existence , file is readable and file is not empty.
 """
 
 
@@ -18,7 +19,7 @@ def read_file(file_name) :
     except FileExistsError: 
         print("File name already exist.")
 
-print(read_file(file_name))
+
 
 
 
