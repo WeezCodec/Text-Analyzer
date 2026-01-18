@@ -5,7 +5,7 @@ file existence , file is readable and file is not empty.
 """
 
 
-file_name = "/home/zynx/Documents/text-analyzer/data/practice_text_analyzer.txt"
+# file_name = "/home/zynx/Documents/text-analyzer/data/practice_text_analyzer.txt"
 
 def read_file(file_name) :
     try : 

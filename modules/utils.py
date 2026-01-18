@@ -6,7 +6,7 @@ It converts texts into a list of words
 """
 import re # Regular expression module
 
-from file_analyzer import read_file , file_name
+# from file_analyzer import read_file , file_name
 
 
 def sentence_splitting(text) : 
@@ -28,8 +28,8 @@ def clean_text (text) :
 
 
 
-def word_split() : 
-    generated_text = clean_text(read_file(file_name))
+def word_split(text) : 
+    generated_text = text
     split_word = re.findall(r"\b[a-zA-Z]+\b" , generated_text)
     return split_word
 
