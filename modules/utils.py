@@ -21,9 +21,6 @@ def sentence_splitting(text) :
     return [s.replace("<DOT>" , ".").strip()  for s in sentence if s.strip()] # replaces back the <DOT> with "."  and clean trailing spaces to avoid messy output.
 
 
-
-
-
 def clean_text (text) : 
 
     text_clean = re.sub(r"[^a-zA-Z0-9\s]+" ,"", text)
